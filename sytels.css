@@ -72,6 +72,10 @@ nav a button{
     color: white;
     margin-left: 30px;
 }
+.bannertext h6{
+    font-size: larger;
+    font-style: inherit;
+}
 .bannertext button{
     background-color: orange;
     color: white;
@@ -162,26 +166,76 @@ footer{
 img{
     max-width: 100%;
 }
+.tour{
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 0 16px;
+}
+.tour video{
+    display: block;
+    width: 100%;
+    max-height: 400px;
+
+}
 
 @media(max-width: 768px) {
-    .ROOMS.images{
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 20px;
-        padding: 0 16px;
-    }
-
-    .ROOMS.Room{
-        width: 100px;
-        max-width: 400px;
-        margin: 0;
-        flex: none;
-    }
-    
-    .ROOMS.Room img{
-        width: 100%;
-        height: 220px;
-        object-fit: cover;
-    }
+.logo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
 }
+
+.link nav{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.banner img{
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+.bannertext{
+    left: 16px;
+    right: 16px;
+}
+.bannertext h1{
+    font: size 1.8rem;
+}
+.bannertext br{
+    display: none;
+}
+
+.ROOMS .images{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 0 16px;
+}
+.ROOMS .Room{
+width: 100%;
+max-width: 400px;
+margin: 0;
+flex: none;
+}
+
+.ROOMS .Room img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.ROOMS .Room br{
+    display: none;
+}
+
+
+
+}
+    
